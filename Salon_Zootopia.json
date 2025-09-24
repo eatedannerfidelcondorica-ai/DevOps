@@ -1,0 +1,11 @@
+{
+  "Salones_infantiles": [
+    {
+      "Nombre": "Zootopia",
+      "Telefono": "75845848",
+      "Ubicacion": "https://maps.app.goo.gl/LcSxQ6nijPSShwHM6",
+      "Imagen": "https://lh3.googleusercontent.com/gps-cs-s/AC9h4nrL5wu1HRU-	T5e2dMk0MUSRON7EFwhBK30isFOgAyZBv-x92cDWJbyowt-aLLcMZew-Arrus3edWNKIy86M7EkkkJVHrK_JVd2qHhgznRZ-	AxCXsBLiUfOmBExQI-R2Cx1OknhO=s1360-w1360-h1020-rw",
+      "Descripcion": "Un espacio de alegría y aventura para los niños"
+    }
+  ]
+}

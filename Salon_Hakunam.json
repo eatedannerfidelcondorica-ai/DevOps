@@ -1,0 +1,11 @@
+{
+  "salones_infantiles": [
+    {
+      "nombre": "Hakuna Matata",
+      "telefono": "70693245",
+      "ubicacion": "https://maps.app.goo.gl/tnffkXvBtGooFH3a8?g_st=aw",
+      "imagen": "https://lh3.googleusercontent.com/gps-cs-s/AC9h4noC7B8uR2XVG_ErR7c8uxfwUVRIlYWGBePzoZDtswByyP5tslN4cLqHtzZVQ6gindq3yOACEYP4SybNrr9NBRsI2ysXdR4QXxJ_FOqs-	m2XYICbkAWneyxF2-4DkFZWhv57OhkThg=s1360-w1360-h1020-rw",
+      "descripcion": "Un salon amplio y  olorido para disfrutar en familia"
+    }
+  ]
+}

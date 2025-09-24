@@ -1,0 +1,11 @@
+{
+  "Salones_infantiles": [
+    {
+      "Nombre": "Merlin",
+      "Telefono": "65567153",
+      "Ubicacion": "https://maps.app.goo.gl/dLWaSogxeDJ6xyFq7",
+      "Imagen": "https://lh3.googleusercontent.com/gps-cs-s/AC9h4npBIb6E8q-eUCS082D0BHptGvJjJ-	FRcibN_DECphWrQZsMEq_QNszgsFGxnvNfp-	VjV0qmkoGju2AFVXzpsVvaFA23NsDPlWUqcyWNRp9ts4Mg8l80p4oNWMQgXIz7RBNnuZU=s1360-w1360-h1020-rw",
+      "Descripcion": "Un salón de juegos amplio y lleno de color, diseñado para la creatividad y la 	diversión de los niños."
+    }
+  ]
+}
